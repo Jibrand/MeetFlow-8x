@@ -61,6 +61,25 @@ export function LoginForm() {
           {error}
         </p>
       )}
+      <section
+        aria-label="Public demo credentials"
+        className="rounded-lg border border-primary/20 bg-primary/5 p-3"
+      >
+        <h2 className="text-xs font-semibold text-foreground">Public demo access</h2>
+        <p className="mt-1 text-[11px] text-muted-foreground">
+          Use these credentials to explore MeetFlow.
+        </p>
+        <dl className="mt-2 space-y-1 text-xs">
+          <div className="flex flex-wrap items-baseline gap-x-2">
+            <dt className="text-muted-foreground">Email:</dt>
+            <dd className="select-all font-mono text-foreground">test@gmail.com</dd>
+          </div>
+          <div className="flex flex-wrap items-baseline gap-x-2">
+            <dt className="text-muted-foreground">Password:</dt>
+            <dd className="select-all font-mono text-foreground">password!@123</dd>
+          </div>
+        </dl>
+      </section>
       <div className="space-y-1">
         <label htmlFor="email" className="text-xs font-medium text-foreground">
           Work Email
